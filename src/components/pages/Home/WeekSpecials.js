@@ -1,7 +1,7 @@
 import {Link} from 'react-router-dom';
 import bruschettaImage from './assets/bruschetta.png';
-import greekSaladImage from './assets/greek-salad.png';
-import lemonDessertImage from './assets/lemon-dessert.png';
+import greekSaladImage from './assets/greek-salad.jpg';
+import lemonDessertImage from './assets/lemon-dessert.jpg';
 import './WeekSpecials.css';
 import pages from '../../../utils/pages';
 import MealCard from './MealCard';
